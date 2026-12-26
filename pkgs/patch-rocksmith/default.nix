@@ -57,14 +57,14 @@
 in
   python3Packages.buildPythonApplication (finalAttrs: {
     pname = "patch-rocksmith";
-    version = "1.1.0";
+    version = "1.1.1";
     pyproject = true;
 
     src = fetchFromCodeberg {
       owner = "rein";
       repo = "linux-rocksmith-patch";
       tag = finalAttrs.version;
-      hash = "sha256-QgmMAF6aewcEOU3gaAGxfkoybPsyZoUc2yS6K0Eoytk=";
+      hash = "sha256-0tcnvI06B8VgETc9kCgU7ZlpR9HSkOeO8en4u7whfAE=";
     };
 
     build-system = [python3Packages.setuptools];
